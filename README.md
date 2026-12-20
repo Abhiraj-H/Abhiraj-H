@@ -20,7 +20,7 @@ I study computer science at PCCOE, specializing in AI and machine learning. I bu
 
 **How many alerts would a reviewer see?** With the threshold fixed on validation data, XGBoost caught **90 of 108 fraud cases** and flagged 263 legitimate transactions in a retrospective test. The API exposes SHAP explanations and checks for changes in incoming features.
 
-[Evaluation results](https://github.com/Abhiraj-H/fraud-detection-api/blob/main/evaluation.json) · [API implementation](https://github.com/Abhiraj-H/fraud-detection-api/blob/main/api/main.py)
+[Try the review queue simulator](https://abhiraj-h.github.io/fraud-detection-api/) · [Evaluation results](https://github.com/Abhiraj-H/fraud-detection-api/blob/main/evaluation.json) · [API implementation](https://github.com/Abhiraj-H/fraud-detection-api/blob/main/api/main.py)
 
 | More projects | Explore |
 | --- | --- |
