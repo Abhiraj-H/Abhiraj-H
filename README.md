@@ -2,7 +2,15 @@
 
 I study computer science at PCCOE, specializing in AI and machine learning. 
 
-[Portfolio](https://portfolio-five-lake-23.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abhirajhiwale/) · [All repositories](https://github.com/Abhiraj-H?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/abhirajhiwale/) · [All repositories](https://github.com/Abhiraj-H?tab=repositories)
+
+## Browser games
+
+**[Play Reverie · Skywhale](https://reverie-skywhale-7x4m.workspace-390720.chatgpt.site/?play=1)** · [Code](https://github.com/Abhiraj-H/reverie-skywhale)  
+Guide a skywhale from the ocean into the stars. Collect coins through ten ascents or switch on autopilot for a quiet flight.
+
+**[Play The Hollow](https://the-hollow-66.workspace-390720.chatgpt.site/)** · [Code](https://github.com/Abhiraj-H/the-hollow)  
+Escape through 66 rooms of horror parkour. Each retry changes the route while a creature climbs after you.
 
 ## Applied machine learning
 
