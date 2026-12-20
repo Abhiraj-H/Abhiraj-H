@@ -1,34 +1,46 @@
-# Abhiraj Hiwale
+![Abhiraj Hiwale · Applied machine learning and interactive systems](header.svg)
 
-I study computer science at PCCOE, specializing in AI and machine learning. 
+I study computer science at PCCOE, specializing in AI and machine learning. I build models for financial risk and test how they behave on later data. I also make browser games.
 
-[LinkedIn](https://www.linkedin.com/in/abhirajhiwale/) · [All repositories](https://github.com/Abhiraj-H?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/abhirajhiwale/) · [Kaggle](https://www.kaggle.com/abhirajhiwale) · [All repositories](https://github.com/Abhiraj-H?tab=repositories)
 
-## Browser games
+### Tools I use
 
-**[Play Reverie · Skywhale](https://reverie-skywhale-7x4m.workspace-390720.chatgpt.site/?play=1)** · [Code](https://github.com/Abhiraj-H/reverie-skywhale)  
-Guide a skywhale from the ocean into the stars. Collect coins through ten ascents or switch on autopilot for a quiet flight.
-
-**[Play The Hollow](https://the-hollow-66.workspace-390720.chatgpt.site/)** · [Code](https://github.com/Abhiraj-H/the-hollow)  
-Escape through 66 rooms of horror parkour. Each retry changes the route while a creature climbs after you.
+![Python](https://img.shields.io/badge/Python-18324a?logo=python&logoColor=ffda65) ![scikit-learn](https://img.shields.io/badge/scikit--learn-18324a?logo=scikitlearn&logoColor=ffbb78) ![FastAPI](https://img.shields.io/badge/FastAPI-18324a?logo=fastapi&logoColor=56e4c0) ![Docker](https://img.shields.io/badge/Docker-18324a?logo=docker&logoColor=79caff) ![TypeScript](https://img.shields.io/badge/TypeScript-18324a?logo=typescript&logoColor=79caff) ![Three.js](https://img.shields.io/badge/Three.js-18324a?logo=threedotjs&logoColor=white)
 
 ## Applied machine learning
 
-**[Credit risk dashboard](https://github.com/Abhiraj-H/credit-risk-dashboard)** · Python, scikit-learn, Tableau
+### [Credit risk dashboard](https://github.com/Abhiraj-H/credit-risk-dashboard)
 
-I ranked 1.35 million resolved Lending Club loans using logistic regression. The observed default rate was **7.0%** in the lowest risk tier and **44.6%** on the watchlist. Class weighting affects calibration, so I used the scores to rank loans and measured actual defaults within each tier.
+**Can a model rank loans correctly and still get the probabilities wrong?** On 445,391 later loans, calibration lowered the Brier score from **0.234 to 0.120**. The model still predicted 10.65% defaults against 14.46% observed.
 
-[View the dashboard](https://github.com/Abhiraj-H/credit-risk-dashboard/blob/main/dashboard.png) · [Inspect the segmentation notebook](https://github.com/Abhiraj-H/credit-risk-dashboard/blob/main/notebooks/04_segmentation.ipynb)
+[View the portfolio dashboard](https://github.com/Abhiraj-H/credit-risk-dashboard/blob/main/dashboard.png) · [Reproduce the separate calibration study](https://github.com/Abhiraj-H/credit-risk-dashboard/blob/main/validate.py)
 
-**[Fraud detection API](https://github.com/Abhiraj-H/fraud-detection-api-)** · XGBoost, FastAPI, SHAP
+### [Fraud detection API](https://github.com/Abhiraj-H/fraud-detection-api)
 
-What pushed a transaction’s risk score up? The API returns the features that contributed most to the prediction. A separate endpoint checks whether incoming data has shifted since training.
+**How many alerts would a reviewer see?** With the threshold fixed on validation data, XGBoost caught **90 of 108 fraud cases** and flagged 263 legitimate transactions in a retrospective test. The API exposes SHAP explanations and checks for changes in incoming features.
 
-[Explore the endpoints](https://github.com/Abhiraj-H/fraud-detection-api-/blob/main/api/main.py) · [Review the drift checks](https://github.com/Abhiraj-H/fraud-detection-api-/blob/main/api/drift.py)
+[Evaluation results](https://github.com/Abhiraj-H/fraud-detection-api/blob/main/evaluation.json) · [API implementation](https://github.com/Abhiraj-H/fraud-detection-api/blob/main/api/main.py)
 
-## Try a project
-
-| Project | What to try |
+| More projects | Explore |
 | --- | --- |
-| [ScamShield](https://scamshield-lake.vercel.app/) | Paste a fictional scam message to see the warning signs and review a draft report. [Source](https://github.com/Abhiraj-H/ScamShield) |
-| [ForgeSight](https://ar-factory-intel.vercel.app/) | Explore a simulated factory floor and inspect machine telemetry. [Source](https://github.com/Abhiraj-H/ar-factory-intel) |
+| [Contract Q&A](https://github.com/Abhiraj-H/contract-rag-and-flux) | Trace a question back to passages retrieved with MiniLM and FAISS. |
+| [ScamShield](https://github.com/Abhiraj-H/ScamShield) | [Try a fictional message](https://scamshield-lake.vercel.app/) and review its warning signs. |
+| [ForgeSight](https://github.com/Abhiraj-H/forgesight-ar) | [Inspect simulated machines](https://ar-factory-intel.vercel.app/) and explore a 3D factory. |
+
+## [Competition notebook](https://github.com/Abhiraj-H/machine-learning-competitions)
+
+- **Zindi · Barbados handwriting recognition** — 187th of 619, October 2026.
+- **Kaggle · Name That LLM** — 0.740 public balanced accuracy recorded for Conditional GLM v2.
+- **[Soccer feature design](https://www.kaggle.com/code/abhirajhiwale/what-happens-after-the-first-pass)** — 25 patterns measured across two event feeds.
+
+## Browser games
+
+| [Play The Hollow](https://the-hollow-66.workspace-390720.chatgpt.site/) | [Play Reverie](https://reverie-skywhale-7x4m.workspace-390720.chatgpt.site/?play=1) |
+| --- | --- |
+| [![Horror parkour](https://raw.githubusercontent.com/Abhiraj-H/the-hollow/main/banner.svg)](https://the-hollow-66.workspace-390720.chatgpt.site/) | [![Skywhale flight](https://raw.githubusercontent.com/Abhiraj-H/reverie-skywhale/main/banner.svg)](https://reverie-skywhale-7x4m.workspace-390720.chatgpt.site/?play=1) |
+| Escape 66 rooms with shifting rules. [Gameplay and code](https://github.com/Abhiraj-H/the-hollow) | Guide a skywhale through ten ascents. [Gameplay and code](https://github.com/Abhiraj-H/reverie-skywhale) |
+
+### Activity and contact
+
+[Recent public work](https://github.com/Abhiraj-H?tab=repositories&sort=updated) · [Competition experiments](https://github.com/Abhiraj-H/machine-learning-competitions/commits/main/) · [Connect on LinkedIn](https://www.linkedin.com/in/abhirajhiwale/)
