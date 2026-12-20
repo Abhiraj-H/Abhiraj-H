@@ -1,6 +1,6 @@
 ![Abhiraj Hiwale · Applied machine learning and interactive systems](header.svg)
 
-I study computer science at PCCOE, specializing in AI and machine learning. I build models for financial risk and test how they behave on later data. I also make browser games.
+I study computer science at PCCOE, specializing in AI and machine learning. 
 
 [LinkedIn](https://www.linkedin.com/in/abhirajhiwale/) · [Kaggle](https://www.kaggle.com/abhirajhiwale) · [All repositories](https://github.com/Abhiraj-H?tab=repositories)
 
