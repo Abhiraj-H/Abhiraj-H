@@ -1,6 +1,6 @@
 # Abhiraj Hiwale
 
-I study computer science at PCCOE, specializing in AI and machine learning. I build tools that help people investigate risk, from a loan portfolio down to a single suspicious transaction.
+I study computer science at PCCOE, specializing in AI and machine learning. 
 
 [Portfolio](https://portfolio-five-lake-23.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abhirajhiwale/) · [All repositories](https://github.com/Abhiraj-H?tab=repositories)
 
